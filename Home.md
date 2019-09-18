@@ -6,6 +6,15 @@
 - [Jack](https://github.com/jackbridger)
 - [Jan](https://github.com/crianonim)
 
+# Installation
+
+```
+npm run db_init
+npm run lint
+npm test
+npm run watch
+```
+
 ## [FIGMA PROTOTYPE](https://www.figma.com/proto/fGXDpjJrW2YupLVyFrv4HD/Local-Food-Ometer?node-id=28%3A220&scaling=scale-down)
 
 
