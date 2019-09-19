@@ -9,6 +9,7 @@
 # Installation
 
 ```
+npm install
 npm run db_init
 npm run lint
 npm test
