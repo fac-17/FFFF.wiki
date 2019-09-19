@@ -150,11 +150,6 @@ Our app user:
 - Willing to travel to different / further supermarkets to get the produce they want
 - Uses the internet and apps - digitally savvy
 
-=====
-
-
-# Main user journey
-
 ## Main user journey 
 
 1. As a user, I need an easy way to find out how local my shopping list is by comparing supermarkets and where they source their food from.
