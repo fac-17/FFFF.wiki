@@ -10,6 +10,13 @@
 
 ```
 npm install
+```
+Create a .env file and paste your database links there:
+```
+TEST_DATABASE_URL=yourPostgreSQLTestingLink
+DATABASE_URL=yourPostgreSQLLink
+```
+```
 npm run db_init
 npm run lint
 npm test
