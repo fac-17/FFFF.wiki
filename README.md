@@ -1,6 +1,8 @@
 # :seedling: Food Miles :seedling:
 As a user, I need an easy way to find out how local my shopping list is by comparing supermarkets and where they source their food from.
 
+![](https://media.giphy.com/media/yaxcIHO5OgP4Y/giphy.gif)
+
 ## Tech Stack
 1. NodeJS + ExpressJS
 2. PostgreSQL
